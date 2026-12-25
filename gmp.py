@@ -105,7 +105,7 @@ try:
 
     headers = raw_df.columns
     col_name = headers[0]  # Name
-    col_rating = headers[2]  # Rating
+    col_rating = headers[1]  # Rating
 
     mainboard_file = f"{path}Mainboard_IPOs.xlsx"
     sme_file = f"{path}SME_IPOs.xlsx"
