@@ -161,20 +161,18 @@ mainboard_row = 1
 while mainboard_row < int(xlsx_value("c13", "main.xlsx")) + 1:
     mainboard_row += 1
     ntfy_message(f"""MAIN_IPO:- {xlsx_value(f'a{mainboard_row}', 'Mainboard_IPOs.xlsx')} 
-PRICE:-  {xlsx_value(f"b{mainboard_row}", "Mainboard_IPOs.xlsx")}
-RATING:-  {xlsx_value(f"c{mainboard_row}", "Mainboard_IPOs.xlsx")}
-CLOSING DATE:-  {xlsx_value(f"i{mainboard_row}", "Mainboard_IPOs.xlsx")}
-LISTING DATE:-   {xlsx_value(f"k{mainboard_row}", "Mainboard_IPOs.xlsx")}""")
+RATING:-  {xlsx_value(f"b{mainboard_row}", "Mainboard_IPOs.xlsx")}
+CLOSING DATE:-  {xlsx_value(f"h{mainboard_row}", "Mainboard_IPOs.xlsx")}
+LISTING DATE:-   {xlsx_value(f"j{mainboard_row}", "Mainboard_IPOs.xlsx")}""")
     wait_time(1)
 
 sme_row = 1
 while sme_row < int(xlsx_value("c14", "main.xlsx")) + 1:
     sme_row += 1
     ntfy_message(f"""SME_IPO:- {xlsx_value(f'a{sme_row}', 'SME_IPOs.xlsx')} 
-PRICE:-  {xlsx_value(f"b{sme_row}", "SME_IPOs.xlsx")}
-RATING:-  {xlsx_value(f"c{sme_row}", "SME_IPOs.xlsx")}
-CLOSING DATE:-  {xlsx_value(f"i{sme_row}", "SME_IPOs.xlsx")}
-LISTING DATE:-   {xlsx_value(f"k{sme_row}", "SME_IPOs.xlsx")}""")
+RATING:-  {xlsx_value(f"b{sme_row}", "SME_IPOs.xlsx")}
+CLOSING DATE:-  {xlsx_value(f"h{sme_row}", "SME_IPOs.xlsx")}
+LISTING DATE:-   {xlsx_value(f"j{sme_row}", "SME_IPOs.xlsx")}""")
     wait_time(1)
 
 xlsx_update("c15", date(), "main.xlsx")
